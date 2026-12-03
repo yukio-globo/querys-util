@@ -1,0 +1,16 @@
+SELECT Id
+    , Name
+    , Controle_de_Emissao__c
+    , Consumo_de_Saldo__c
+    , Consumo_de_Saldo__r.Name
+    , Consumo_de_Saldo__r.Order__c
+    , Consumo_de_Saldo__r.Controle_de_Saldo__r.Item_Compromisso__r.Deal__r.Name
+    , Consumo_de_Saldo__r.OIRP__c
+    , Valor__c
+    , Data_Envio_Integracao__c
+    , CreatedDate
+    , Erro_Integracao__c
+    , Mensagem_Erro_Integracao__c
+FROM Nota__c
+WHERE Consumo_de_Saldo__r.Controle_de_Saldo__r.Item_Compromisso__r.Deal__r.Name
+    IN ('C-4394')

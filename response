@@ -1,0 +1,17 @@
+neste arquivo, existe uma aba de historico, ela ilustra qualquer alteração de status de um compromisso, que é identificado pela coluna D parent.Name.
+
+Quero que você me gere um excel de resposta com o tempo de aprovação de cada compromisso (definido pela coluna D). Esse tempo é definido por:
+
+tempo máximo da coluna R created date e a coluna Q new value é igual a "Ativo" menos o tempo mínimo da coluna R created date e a coluna P old value é igual a "Rascunho".
+
+alem disso, quero o tempo até análise do executivo, definido por:
+
+tempo máximo da coluna R created date e a coluna Q new value é igual a "Validação" menos o tempo mínimo da coluna R created date e a coluna P old value é igual a "Rascunho".
+
+e o tempo de análise da OPEC, definido por:
+
+tempo máximo da coluna R created date e a coluna Q new value é igual a "Ativo" menos o tempo mínimo da coluna R created date e a coluna P old value é igual a "Validação".
+
+Os tempos devem estar formatos como Dias, Horas, Minutos
+
+Crie também uma aba de resumo com os tempos médios de aprovação do executivo de vendas, opec e tempo médio geral até aprovação

@@ -1,0 +1,25 @@
+
+SELECT market_order__r.opportunityId__r.Termo_de_compromisso__r.name
+    , market_order__r.opportunityId__r.ObservacoesParcelas__c
+    , market_order__r.opportunityId__c
+    , market_order__r.opportunityId__r.Name
+    , market_order__r.Total_Negociado__c
+    , market_order__r.ADVERTISER_S_NAME__c
+    , market_order__r.advertiser__r.CNPJ__c
+    , market_order__r.Name
+    , market_order__c
+    , market_order__r.aa_negociado_paytv__c
+    , Audiencia_Agregada_Negociado__c
+    , Outros_Parceiros_Negociado__c
+    , Bundle_Name__c
+    , PayTv_Total_Negociado__c
+    , ML_PayTv_Total_Negociado__c
+    , ML_SC_PayTv_Total_Negociado__c
+    , Free_to_Air_Total_Negociado__c
+    , ML_Free_to_Air_Total_Negociado__c
+    , ML_SC_Free_to_Air_Total_Negociado__c
+    , Digital_Total_Negociado__c
+    , ML_Digital_Total_Negociado__c
+    , ML_SC_Digital_Total_Negociado__c
+FROM market_order_line__c 
+WHERE market_order__r.opportunityId__r.Termo_de_compromisso__r.Id = 'a25SG000004MoblYAC'

@@ -1,0 +1,19 @@
+SELECT ParentId
+    , Parent.Name
+    , parent.Forma_de_Pagamento__c
+    , Parent.Opportunity__r.Name
+    , Parent.Advertiser__r.Nome_Instituicao__c
+    , Parent.Advertiser__r.CNPJ__c
+    , parent.Agency__r.Name
+    , Parent.CreatedDate
+    , parent.Status__c
+    , parent.Fase__c
+    , Parent.CreatedBy.Name
+    , OldValue
+    , NewValue
+    , CreatedDate
+    , CreatedBy.Name
+FROM Deal__History   
+WHERE (Field = 'Fase__c' OR Field = 'Status__c')
+    AND Parent.CreatedDate >= 2026-01-01T00:00:00.000-03:00 
+    AND Parent.CreatedDate <= 2026-12-31T23:59:59.999-03:00
