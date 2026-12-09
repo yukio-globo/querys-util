@@ -15,5 +15,5 @@ SELECT ParentId
     , CreatedBy.Name
 FROM Deal__History   
 WHERE (Field = 'Fase__c' OR Field = 'Status__c')
-    AND Parent.CreatedDate >= 2026-01-01T00:00:00.000-03:00 
-    AND Parent.CreatedDate <= 2026-12-31T23:59:59.999-03:00
+    AND Parent.Start_Date__c >= 2026-01-01
+    AND Parent.End_Date__c  <= 2026-12-31
