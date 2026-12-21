@@ -1,4 +1,5 @@
 SELECT id
+    , Name
     , Consumo_de_Saldo__c
     , Consumo_de_Saldo__r.Name
     , Controle_de_Emissao__c
