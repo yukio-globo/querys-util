@@ -2,8 +2,11 @@ SELECT id
     , Name
     , Consumo_de_Saldo__c
     , Consumo_de_Saldo__r.Name
+    , Consumo_de_Saldo__r.Operacao__c
+    , Consumo_de_Saldo__r.Origem__c
     , Controle_de_Emissao__c
     , Controle_de_Emissao__r.Name
+    , Controle_de_Emissao__r.Operacao__c
     , Valor__c
     , LinhaNegocio__c
     , CreatedDate
