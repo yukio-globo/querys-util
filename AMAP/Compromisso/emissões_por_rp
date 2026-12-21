@@ -1,0 +1,12 @@
+SELECT id
+    , Name
+    , Valor__c
+    , Compromisso__r.Name
+    , Compromisso__r.Advertiser__r.Name
+    , Compromisso__r.Agency__r.Name
+    , Origem__c
+    , RP__c
+    , Data_Envio_Faturamento__c
+    , CreatedBy.Name
+FROM Controle_Emissao__c
+WHERE RP__c = '429662'
