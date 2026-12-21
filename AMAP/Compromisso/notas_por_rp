@@ -1,0 +1,13 @@
+SELECT id
+    , Consumo_de_Saldo__c
+    , Consumo_de_Saldo__r.Name
+    , Controle_de_Emissao__c
+    , Controle_de_Emissao__r.Name
+    , Valor__c
+    , LinhaNegocio__c
+    , CreatedDate
+    , CreatedBy.Name
+    , Mensagem_Erro_Integracao__c
+    , Data_Envio_Integracao__c
+FROM Nota__c
+WHERE (Consumo_de_Saldo__r.RP__c = '429662' OR Controle_de_Emissao__r.RP__c = '429662')
